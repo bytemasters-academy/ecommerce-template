@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+
+    <title>ورود به حساب | نیلی‌کالا</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="auth">
+    <!-- نوتیفیکیشن -->
+    <div id="toast" class="toast"></div>
+
+    <div class="glass abox">
+      <aside>
+        <a class="brand" href="index.html" aria-label="نیلی‌کالا، صفحه اصلی">
+          <b>ن</b>
+          <span>نیلی‌کالا</span>
+        </a>
+
+        <h2>خرید ساده‌تر با حساب نیلی</h2>
+
+        <ul>
+          <li>پیگیری لحظه‌ای سفارش‌ها</li>
+          <li>ذخیره کالاهای دلخواه</li>
+          <li>اطلاع از تخفیف‌ها</li>
+        </ul>
+      </aside>
+
+      <main>
+        <nav class="atabs">
+          <a href="login.html" aria-current="page">ورود</a>
+          <a href="register.html">ثبت‌نام</a>
+        </nav>
+
+        <h1>ورود به حساب</h1>
+
+        <p class="muted">شماره موبایل و رمز عبور خود را وارد کنید.</p>
+
+        <form id="loginForm" novalidate>
+          <!-- شماره موبایل -->
+          <label class="f">
+            شماره موبایل
+
+            <input
+              type="tel"
+              name="mobile"
+              id="mobile"
+              inputmode="numeric"
+              placeholder="09123456789"
+              autocomplete="tel"
+              dir="ltr"
+            />
+
+            <small class="field-message" id="mobileMessage"></small>
+          </label>
+
+          <!-- رمز عبور -->
+          <label class="f">
+            رمز عبور
+
+            <div class="password-wrapper">
+              <input
+                id="password"
+                type="password"
+                name="password"
+                autocomplete="current-password"
+                dir="ltr"
+              />
+
+              <button
+                type="button"
+                class="toggle-password"
+                id="togglePassword"
+                aria-label="نمایش رمز عبور"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </button>
+            </div>
+
+            <small class="field-message" id="passwordMessage"></small>
+          </label>
+
+          <p>
+            <a href="#">رمز عبور را فراموش کرده‌اید؟</a>
+          </p>
+
+          <button type="submit" class="btn wide">ورود</button>
+        </form>
+
+        <p>
+          <a href="index.html">بازگشت به فروشگاه</a>
+        </p>
+      </main>
+    </div>
+
+    <script src="public/script/login.js" type="module"></script>
+  </body>
+</html>

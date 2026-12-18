@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>خانه | نیلی‌کالا</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="glass hdr">
+      <div class="h1row">
+        <a class="brand" href="index.html" aria-label="نیلی‌کالا، صفحه اصلی"
+          ><b>ن</b><span>نیلی‌کالا</span></a
+        >
+        <form class="hsearch" action="products.html" role="search">
+          <svg class="hi" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M11 18a7 7 0 100-14 7 7 0 000 14M20 20l-4-4" /></svg
+          ><input
+            type="search"
+            name="q"
+            placeholder="جستجوی کالا، برند یا دسته"
+            aria-label="جستجو"
+            autocomplete="off"
+          /><button class="btn">جستجو</button>
+          <div class="sug">
+            <p>جستجوهای پرطرفدار</p>
+            <a href="products.html">هدفون</a
+            ><a href="products.html">گوشی موبایل</a
+            ><a href="products.html">لپ‌تاپ دانشجویی</a
+            ><a href="products.html">کفش دویدن</a>
+          </div>
+        </form>
+        <div class="hact">
+          <a class="hbtn" href="login.html"
+            ><svg class="hi" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M12 12a4 4 0 100-8 4 4 0 000 8M4 21c1-8 15-8 16 0"
+              /></svg
+            ><span>ورود | ثبت‌نام</span></a
+          ><a class="hbtn" href="#" aria-label="سبد خرید، ۲ کالا"
+            ><svg class="hi" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 4h2l3 12h10l3-8H6M9 20h.01M17 20h.01" /></svg
+            ><em>۲</em></a
+          >
+        </div>
+      </div>
+      <nav class="h2row" aria-label="منوی اصلی">
+        <details>
+          <summary>
+            <svg class="hi" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16" /></svg
+            >دسته‌بندی کالاها
+          </summary>
+          <div class="drop">
+            <a href="products.html">موبایل</a><a href="products.html">لپ‌تاپ</a
+            ><a href="products.html">صوتی</a
+            ><a href="products.html">ساعت هوشمند</a
+            ><a href="products.html">پوشاک</a><a href="products.html">دوربین</a>
+          </div>
+        </details>
+        <div class="hlinks">
+          <a href="index.html" aria-current="page">خانه</a
+          ><a href="products.html">محصولات</a><a href="articles.html">مجله</a>
+        </div>
+        <p>
+          <svg class="hi" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 6h11v10H3zM14 10h4l3 3v3h-7" /></svg
+          >ارسال به سراسر ایران
+        </p>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <img src="public/img/header.avif" alt="فروشگاه" loading="lazy" />
+        <div class="glass panel">
+          <h1>جشنواره زمستانی نیلی</h1>
+          <p>تا ۲۵ درصد تخفیف روی کالای دیجیتال و پوشاک، تا پایان هفته.</p>
+          <a class="btn" href="products.html">دیدن تخفیف‌ها</a>
+        </div>
+      </section>
+      <div class="cats">
+        <a href="products.html"
+          ><span><i data-lucide="smartphone"></i></span>موبایل</a
+        >
+        <a href="products.html"
+          ><span><i data-lucide="laptop"></i></span>لپ‌تاپ</a
+        >
+        <a href="products.html"
+          ><span><i data-lucide="headphones"></i></span>صوتی</a
+        >
+        <a href="products.html"
+          ><span><i data-lucide="watch"></i></span>ساعت</a
+        >
+        <a href="products.html"
+          ><span><i data-lucide="footprints"></i></span>پوشاک</a
+        >
+        <a href="products.html"
+          ><span><i data-lucide="camera"></i></span>دوربین</a
+        >
+        <a href="products.html"
+          ><span><i data-lucide="house"></i></span>خانه</a
+        >
+        <a href="products.html"
+          ><span><i data-lucide="book-open"></i></span>کتاب</a
+        >
+      </div>
+      <section class="deal">
+        <div class="sh">
+          <h2>پیشنهاد شگفت‌انگیز</h2>
+          <a href="products.html">مشاهده همه</a>
+        </div>
+        <div class="scroller" id="products">
+          <article class="card">
+            <a href="product.html">
+              <figure>
+                <img
+                  src="public/img/The-best-cheap-Bluetooth-headphones.webp"
+                  alt="هدفون بی‌سیم مدل استودیو"
+                  loading="lazy"
+                />
+              </figure>
+              <h3>هدفون بی‌سیم مدل استودیو</h3>
+            </a>
+            <p class="rate">★ ۴٫۶</p>
+            <p class="price">
+              <b class="off">۱۸٪</b
+              ><strong>۴٬۸۹۰٬۰۰۰ <small>تومان</small></strong>
+            </p>
+          </article>
+          <article class="card">
+            <a href="product.html">
+              <figure>
+                <img
+                  src="public/img/whatch.jpg"
+                  alt="ساعت هوشمند مینیمال"
+                  loading="lazy"
+                />
+              </figure>
+              <h3>ساعت هوشمند مینیمال</h3>
+            </a>
+            <p class="rate">★ ۴٫۳</p>
+            <p class="price">
+              <b class="off">۱۰٪</b
+              ><strong>۳٬۲۵۰٬۰۰۰ <small>تومان</small></strong>
+            </p>
+          </article>
+          <article class="card">
+            <a href="product.html">
+              <figure>
+                <img
+                  src="public/img/nike.avif"
+                  alt="کفش دویدن سبک"
+                  loading="lazy"
+                />
+              </figure>
+              <h3>کفش دویدن سبک</h3>
+            </a>
+            <p class="rate">★ ۴٫۵</p>
+            <p class="price">
+              <b class="off">۲۵٪</b
+              ><strong>۲٬۷۴۰٬۰۰۰ <small>تومان</small></strong>
+            </p>
+          </article>
+          <article class="card">
+            <a href="product.html">
+              <figure>
+                <img
+                  src="public/img/loptop.webp"
+                  alt="لپ‌تاپ ۱۴ اینچی"
+                  loading="lazy"
+                />
+              </figure>
+              <h3>لپ‌تاپ ۱۴ اینچی</h3>
+            </a>
+            <p class="rate">★ ۴٫۷</p>
+            <p class="price">
+              <b class="off">۷٪</b
+              ><strong>۵۲٬۹۰۰٬۰۰۰ <small>تومان</small></strong>
+            </p>
+          </article>
+          <article class="card">
+            <a href="product.html">
+              <figure>
+                <img
+                  src="public/img/phone.webp"
+                  alt="گوشی موبایل ۲۵۶ گیگ"
+                  loading="lazy"
+                />
+              </figure>
+              <h3>گوشی موبایل ۲۵۶ گیگ</h3>
+            </a>
+            <p class="rate">★ ۴٫۴</p>
+            <p class="price">
+              <b class="off">۵٪</b
+              ><strong>۲۸٬۴۰۰٬۰۰۰ <small>تومان</small></strong>
+            </p>
+          </article>
+          <article class="card">
+            <a href="product.html">
+              <figure>
+                <img
+                  src="public/img/camera.jpg"
+                  alt="دوربین چاپ فوری"
+                  loading="lazy"
+                />
+              </figure>
+              <h3>دوربین چاپ فوری</h3>
+            </a>
+            <p class="rate">★ ۴٫۲</p>
+            <p class="price">
+              <b class="off">۱۲٪</b
+              ><strong>۶٬۱۰۰٬۰۰۰ <small>تومان</small></strong>
+            </p>
+          </article>
+        </div>
+      </section>
+      <ul class="trust">
+        <li class="glass">🚚 ارسال سریع</li>
+        <li class="glass">↩️ ۷ روز ضمانت بازگشت</li>
+        <li class="glass">✅ ضمانت اصالت کالا</li>
+        <li class="glass">💳 پرداخت امن</li>
+      </ul>
+      <div class="sh">
+        <h2>پرفروش‌ترین‌ها</h2>
+        <a href="products.html">مشاهده همه</a>
+      </div>
+      <!-- START AMAZING -->
+      <div class="grid amazing">
+        <article class="card">
+          <a href="product.html">
+            <figure>
+              <img
+                src="public/img/camera.jpg"
+                alt="دوربین چاپ فوری"
+                loading="lazy"
+              />
+            </figure>
+            <h3>دوربین چاپ فوری</h3>
+          </a>
+          <p class="rate">★ ۴٫۲</p>
+          <p class="price">
+            <b class="off">۱۲٪</b
+            ><strong>۶٬۱۰۰٬۰۰۰ <small>تومان</small></strong>
+          </p>
+        </article>
+        <article class="card">
+          <a href="product.html">
+            <figure>
+              <img
+                src="public/img/phone.webp"
+                alt="گوشی موبایل ۲۵۶ گیگ"
+                loading="lazy"
+              />
+            </figure>
+            <h3>گوشی موبایل ۲۵۶ گیگ</h3>
+          </a>
+          <p class="rate">★ ۴٫۴</p>
+          <p class="price">
+            <b class="off">۵٪</b
+            ><strong>۲۸٬۴۰۰٬۰۰۰ <small>تومان</small></strong>
+          </p>
+        </article>
+        <article class="card">
+          <a href="product.html">
+            <figure>
+              <img
+                src="public/img/loptop.webp"
+                alt="لپ‌تاپ ۱۴ اینچی"
+                loading="lazy"
+              />
+            </figure>
+            <h3>لپ‌تاپ ۱۴ اینچی</h3>
+          </a>
+          <p class="rate">★ ۴٫۷</p>
+          <p class="price">
+            <b class="off">۷٪</b
+            ><strong>۵۲٬۹۰۰٬۰۰۰ <small>تومان</small></strong>
+          </p>
+        </article>
+        <article class="card">
+          <a href="product.html">
+            <figure>
+              <img
+                src="public/img/nike.avif"
+                alt="کفش دویدن سبک"
+                loading="lazy"
+              />
+            </figure>
+            <h3>کفش دویدن سبک</h3>
+          </a>
+          <p class="rate">★ ۴٫۵</p>
+          <p class="price">
+            <b class="off">۲۵٪</b
+            ><strong>۲٬۷۴۰٬۰۰۰ <small>تومان</small></strong>
+          </p>
+        </article>
+      </div>
+
+      <!-- END AMAZING -->
+
+      <div class="sh">
+        <h2>از مجله نیلی</h2>
+        <a href="articles.html">مشاهده همه</a>
+      </div>
+
+      <!-- START BLOGS -->
+
+      <div class="grid posts" id="blogsContainer">
+        <article class="card post">
+          <a href="article.html">
+            <figure>
+              <img
+                src="public/img/loptop.webp"
+                alt="راهنمای خرید لپ‌تاپ برای دانشجوها"
+                loading="lazy"
+              />
+            </figure>
+            <h3>راهنمای خرید لپ‌تاپ برای دانشجوها</h3>
+          </a>
+          <p class="muted">فناوری، ۶ دقیقه مطالعه</p>
+        </article>
+        <article class="card post">
+          <a href="article.html">
+            <figure>
+              <img
+                src="public/img/The-best-cheap-Bluetooth-headphones.webp"
+                alt="هدفون روی‌گوشی یا توگوشی؟"
+                loading="lazy"
+              />
+            </figure>
+            <h3>هدفون روی‌گوشی یا توگوشی؟</h3>
+          </a>
+          <p class="muted">صدا، ۴ دقیقه مطالعه</p>
+        </article>
+        <article class="card post">
+          <a href="article.html">
+            <figure>
+              <img
+                src="public/img/nike.avif"
+                alt="چطور کفش دویدن مناسب انتخاب کنیم"
+                loading="lazy"
+              />
+            </figure>
+            <h3>چطور کفش دویدن مناسب انتخاب کنیم</h3>
+          </a>
+          <p class="muted">ورزش، ۵ دقیقه مطالعه</p>
+        </article>
+      </div>
+
+      <!-- END BLOGS -->
+    </main>
+    <footer>
+      <div>
+        <h3>نیلی‌کالا</h3>
+        <p>خرید مطمئن، ارسال سریع به سراسر ایران.</p>
+      </div>
+      <div>
+        <h3>خدمات</h3>
+        <p>پیگیری سفارش<br />رویه بازگشت کالا<br />پرسش‌های متداول</p>
+      </div>
+      <div>
+        <h3>خبرنامه</h3>
+        <input type="email" placeholder="ایمیل شما" aria-label="ایمیل" />
+        <button class="btn">عضویت</button>
+      </div>
+    </footer>
+    <nav class="glass tabbar">
+      <a href="index.html" aria-current="page">خانه</a
+      ><a href="products.html">محصولات</a>
+      <a href="articles.html">مجله</a>
+    </nav>
+
+    <script src="public/script/index-script.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
